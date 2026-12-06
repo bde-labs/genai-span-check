@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genai-span-check"
+version = "0.1.0"
+description = "Check saved OpenTelemetry GenAI tool call spans for common problems."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["opentelemetry", "genai", "tracing", "validation"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+genai-span-check = "genai_span_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/genai-span-check"
+Repository = "https://github.com/bde-labs/genai-span-check"
+Issues = "https://github.com/bde-labs/genai-span-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["genai_span_check*"]
