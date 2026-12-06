@@ -1,0 +1,5 @@
+{"resourceSpans":[{"scopeSpans":[{"spans":[
+{"traceId":"5b8aa5a2d2c872e8321cf37308d69df2","spanId":"00f067aa0ba902b7","parentSpanId":"","name":"invoke_agent helper","kind":1,"startTimeUnixNano":"1000","attributes":[{"key":"gen_ai.operation.name","value":{"stringValue":"invoke_agent"}},{"key":"gen_ai.agent.name","value":{"stringValue":"helper"}}]},
+{"traceId":"5b8aa5a2d2c872e8321cf37308d69df2","spanId":"1000000000000011","parentSpanId":"00f067aa0ba902b7","name":"execute_tool read_file","kind":1,"startTimeUnixNano":"2000","attributes":[{"key":"gen_ai.operation.name","value":{"stringValue":"execute_tool"}},{"key":"gen_ai.tool.name","value":{"stringValue":"read_file"}}]},
+{"traceId":"5b8aa5a2d2c872e8321cf37308d69df2","spanId":"1000000000000012","parentSpanId":"00f067aa0ba902b7","name":"execute_tool read_file","kind":1,"startTimeUnixNano":"3000","attributes":[{"key":"gen_ai.operation.name","value":{"stringValue":"execute_tool"}},{"key":"gen_ai.tool.name","value":{"stringValue":"read_file"}}]}
+]}]}]}
